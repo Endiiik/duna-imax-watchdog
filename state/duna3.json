@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:49:36",
+ "updated": "2026-11-29T06:53:55",
  "events": {
   "248952": {
    "id": "248952",
@@ -622,9 +622,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291588",
    "soldOut": false,
-   "ratio": 0.4052,
+   "ratio": 0.3974,
    "capacity": 385,
-   "free": 156
+   "free": 153
   },
   "291589": {
    "id": "291589",
