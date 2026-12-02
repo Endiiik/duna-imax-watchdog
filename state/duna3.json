@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:02:41",
+ "updated": "2026-12-02T19:03:20",
  "events": {
   "248952": {
    "id": "248952",
@@ -547,9 +547,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291585",
    "soldOut": false,
-   "ratio": 0.2649,
+   "ratio": 0.2623,
    "capacity": 385,
-   "free": 102
+   "free": 101
   },
   "291586": {
    "id": "291586",
@@ -597,9 +597,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291587",
    "soldOut": false,
-   "ratio": 0.2,
+   "ratio": 0.1922,
    "capacity": 385,
-   "free": 77
+   "free": 74
   },
   "291588": {
    "id": "291588",
@@ -797,9 +797,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291595",
    "soldOut": false,
-   "ratio": 0.2987,
+   "ratio": 0.2909,
    "capacity": 385,
-   "free": 115
+   "free": 112
   },
   "291596": {
    "id": "291596",
