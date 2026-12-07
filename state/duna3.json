@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:44:23",
+ "updated": "2026-12-07T20:45:16",
  "events": {
   "248952": {
    "id": "248952",
@@ -147,9 +147,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/267902",
    "soldOut": false,
-   "ratio": 0.0545,
+   "ratio": 0.0597,
    "capacity": 385,
-   "free": 21
+   "free": 23
   },
   "267904": {
    "id": "267904",
@@ -275,6 +275,31 @@
    "ratio": 0.0338,
    "capacity": 385,
    "free": 13
+  },
+  "267910": {
+   "id": "267910",
+   "film": "Duna: část třetí",
+   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
+   "cinema": "Praha Flora, OC FLORA",
+   "cinemaId": "1052",
+   "datetime": "2026-12-18T20:40:00",
+   "auditorium": "IMAX VOLVO",
+   "attrs": [
+    "12-plus",
+    "2d",
+    "70-mm",
+    "action",
+    "adventure",
+    "drama",
+    "first-subbed-lang-cs",
+    "sci-fi",
+    "subbed"
+   ],
+   "booking": "https://tickets.cinemacity.cz/order/267910",
+   "soldOut": false,
+   "ratio": 0.0416,
+   "capacity": 385,
+   "free": 16
   },
   "267911": {
    "id": "267911",
@@ -547,9 +572,34 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291586",
    "soldOut": false,
-   "ratio": 0.1636,
+   "ratio": 0.161,
    "capacity": 385,
-   "free": 63
+   "free": 62
+  },
+  "291587": {
+   "id": "291587",
+   "film": "Duna: část třetí",
+   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
+   "cinema": "Praha Flora, OC FLORA",
+   "cinemaId": "1052",
+   "datetime": "2026-12-21T19:00:00",
+   "auditorium": "IMAX VOLVO",
+   "attrs": [
+    "12-plus",
+    "2d",
+    "70-mm",
+    "action",
+    "adventure",
+    "drama",
+    "first-subbed-lang-cs",
+    "sci-fi",
+    "subbed"
+   ],
+   "booking": "https://tickets.cinemacity.cz/order/291587",
+   "soldOut": false,
+   "ratio": 0.1221,
+   "capacity": 385,
+   "free": 47
   },
   "291588": {
    "id": "291588",
@@ -797,9 +847,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291597",
    "soldOut": false,
-   "ratio": 0.174,
+   "ratio": 0.1688,
    "capacity": 385,
-   "free": 67
+   "free": 65
   },
   "291598": {
    "id": "291598",
