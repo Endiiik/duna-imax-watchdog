@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-19T16:40:01",
+ "updated": "2026-12-19T17:40:51",
  "events": {
-  "267914": {
-   "id": "267914",
-   "film": "Duna: část třetí",
-   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
-   "cinema": "Praha Flora, OC FLORA",
-   "cinemaId": "1052",
-   "datetime": "2026-12-19T17:20:00",
-   "auditorium": "IMAX VOLVO",
-   "attrs": [
-    "12-plus",
-    "2d",
-    "70-mm",
-    "action",
-    "adventure",
-    "drama",
-    "first-subbed-lang-cs",
-    "sci-fi",
-    "subbed"
-   ],
-   "booking": "https://tickets.cinemacity.cz/order/267914",
-   "soldOut": false,
-   "ratio": 0.0234,
-   "capacity": 385,
-   "free": 9
-  },
   "267915": {
    "id": "267915",
    "film": "Duna: část třetí",
@@ -72,9 +47,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299508",
    "soldOut": false,
-   "ratio": 0.3636,
+   "ratio": 0.3584,
    "capacity": 385,
-   "free": 140
+   "free": 138
   },
   "267916": {
    "id": "267916",
@@ -97,9 +72,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/267916",
    "soldOut": false,
-   "ratio": 0.0545,
+   "ratio": 0.0571,
    "capacity": 385,
-   "free": 21
+   "free": 22
   },
   "267922": {
    "id": "267922",
@@ -197,9 +172,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299509",
    "soldOut": false,
-   "ratio": 0.4649,
+   "ratio": 0.4571,
    "capacity": 385,
-   "free": 179
+   "free": 176
   },
   "291584": {
    "id": "291584",
@@ -497,9 +472,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291595",
    "soldOut": false,
-   "ratio": 0.1792,
+   "ratio": 0.1766,
    "capacity": 385,
-   "free": 69
+   "free": 68
   },
   "291596": {
    "id": "291596",
@@ -522,9 +497,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291596",
    "soldOut": false,
-   "ratio": 0.1766,
+   "ratio": 0.187,
    "capacity": 385,
-   "free": 68
+   "free": 72
   },
   "291597": {
    "id": "291597",
@@ -547,9 +522,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291597",
    "soldOut": false,
-   "ratio": 0.1195,
+   "ratio": 0.1143,
    "capacity": 385,
-   "free": 46
+   "free": 44
   },
   "291598": {
    "id": "291598",
@@ -597,9 +572,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299171",
    "soldOut": false,
-   "ratio": 0.3429,
+   "ratio": 0.3247,
    "capacity": 385,
-   "free": 132
+   "free": 125
   },
   "299172": {
    "id": "299172",
@@ -672,9 +647,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299174",
    "soldOut": false,
-   "ratio": 0.2883,
+   "ratio": 0.2831,
    "capacity": 385,
-   "free": 111
+   "free": 109
   },
   "299175": {
    "id": "299175",
@@ -797,9 +772,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299179",
    "soldOut": false,
-   "ratio": 0.2961,
+   "ratio": 0.2883,
    "capacity": 385,
-   "free": 114
+   "free": 111
   },
   "299180": {
    "id": "299180",
@@ -1072,9 +1047,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299198",
    "soldOut": false,
-   "ratio": 0.4182,
+   "ratio": 0.413,
    "capacity": 385,
-   "free": 161
+   "free": 159
   },
   "299187": {
    "id": "299187",
@@ -1151,6 +1126,31 @@
    "capacity": 385,
    "free": 96
   },
+  "299196": {
+   "id": "299196",
+   "film": "Duna: část třetí",
+   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
+   "cinema": "Praha Flora, OC FLORA",
+   "cinemaId": "1052",
+   "datetime": "2026-12-29T19:00:00",
+   "auditorium": "IMAX VOLVO",
+   "attrs": [
+    "12-plus",
+    "2d",
+    "70-mm",
+    "action",
+    "adventure",
+    "drama",
+    "first-subbed-lang-cs",
+    "sci-fi",
+    "subbed"
+   ],
+   "booking": "https://tickets.cinemacity.cz/order/299196",
+   "soldOut": false,
+   "ratio": 0.2468,
+   "capacity": 385,
+   "free": 95
+  },
   "299199": {
    "id": "299199",
    "film": "Duna: část třetí",
@@ -1222,9 +1222,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299191",
    "soldOut": false,
-   "ratio": 0.3013,
+   "ratio": 0.2909,
    "capacity": 385,
-   "free": 116
+   "free": 112
   },
   "299194": {
    "id": "299194",
