@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:17:13",
+ "updated": "2026-12-21T15:18:00",
  "events": {
   "291586": {
    "id": "291586",
@@ -22,9 +22,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291586",
    "soldOut": false,
-   "ratio": 0.0961,
+   "ratio": 0.0883,
    "capacity": 385,
-   "free": 37
+   "free": 34
   },
   "291587": {
    "id": "291587",
@@ -47,9 +47,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291587",
    "soldOut": false,
-   "ratio": 0.0779,
+   "ratio": 0.0753,
    "capacity": 385,
-   "free": 30
+   "free": 29
   },
   "291588": {
    "id": "291588",
@@ -72,9 +72,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291588",
    "soldOut": false,
-   "ratio": 0.1221,
+   "ratio": 0.1195,
    "capacity": 385,
-   "free": 47
+   "free": 46
   },
   "291589": {
    "id": "291589",
@@ -747,9 +747,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299189",
    "soldOut": false,
-   "ratio": 0.2286,
+   "ratio": 0.226,
    "capacity": 385,
-   "free": 88
+   "free": 87
   },
   "299192": {
    "id": "299192",
@@ -897,9 +897,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299193",
    "soldOut": false,
-   "ratio": 0.2234,
+   "ratio": 0.213,
    "capacity": 385,
-   "free": 86
+   "free": 82
   },
   "299196": {
    "id": "299196",
@@ -972,9 +972,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299188",
    "soldOut": false,
-   "ratio": 0.3844,
+   "ratio": 0.387,
    "capacity": 385,
-   "free": 148
+   "free": 149
   },
   "299191": {
    "id": "299191",
@@ -1097,9 +1097,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/301991",
    "soldOut": false,
-   "ratio": 0.5714,
+   "ratio": 0.5662,
    "capacity": 385,
-   "free": 220
+   "free": 218
   },
   "301992": {
    "id": "301992",
@@ -1147,9 +1147,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/301993",
    "soldOut": false,
-   "ratio": 0.4961,
+   "ratio": 0.4675,
    "capacity": 385,
-   "free": 191
+   "free": 180
   }
  }
 }
