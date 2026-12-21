@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-21T09:12:57",
+ "updated": "2026-12-21T10:13:58",
  "events": {
-  "291584": {
-   "id": "291584",
-   "film": "Duna: část třetí",
-   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
-   "cinema": "Praha Flora, OC FLORA",
-   "cinemaId": "1052",
-   "datetime": "2026-12-21T09:00:00",
-   "auditorium": "IMAX VOLVO",
-   "attrs": [
-    "12-plus",
-    "2d",
-    "70-mm",
-    "action",
-    "adventure",
-    "drama",
-    "first-subbed-lang-cs",
-    "sci-fi",
-    "subbed"
-   ],
-   "booking": "https://tickets.cinemacity.cz/order/291584",
-   "soldOut": false,
-   "ratio": 0.1636,
-   "capacity": 385,
-   "free": 63
-  },
   "291585": {
    "id": "291585",
    "film": "Duna: část třetí",
@@ -72,9 +47,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291586",
    "soldOut": false,
-   "ratio": 0.1117,
+   "ratio": 0.1065,
    "capacity": 385,
-   "free": 43
+   "free": 41
   },
   "291587": {
    "id": "291587",
@@ -122,9 +97,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291588",
    "soldOut": false,
-   "ratio": 0.1377,
+   "ratio": 0.1429,
    "capacity": 385,
-   "free": 53
+   "free": 55
   },
   "291589": {
    "id": "291589",
@@ -147,9 +122,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291589",
    "soldOut": false,
-   "ratio": 0.1896,
+   "ratio": 0.1948,
    "capacity": 385,
-   "free": 73
+   "free": 75
   },
   "291590": {
    "id": "291590",
@@ -247,9 +222,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291593",
    "soldOut": false,
-   "ratio": 0.1688,
+   "ratio": 0.1662,
    "capacity": 385,
-   "free": 65
+   "free": 64
   },
   "291594": {
    "id": "291594",
@@ -347,9 +322,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/291597",
    "soldOut": false,
-   "ratio": 0.1039,
+   "ratio": 0.1091,
    "capacity": 385,
-   "free": 40
+   "free": 42
   },
   "291598": {
    "id": "291598",
@@ -397,9 +372,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299171",
    "soldOut": false,
-   "ratio": 0.2831,
+   "ratio": 0.2805,
    "capacity": 385,
-   "free": 109
+   "free": 108
   },
   "299172": {
    "id": "299172",
@@ -422,9 +397,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299172",
    "soldOut": false,
-   "ratio": 0.2779,
+   "ratio": 0.2805,
    "capacity": 385,
-   "free": 107
+   "free": 108
   },
   "299173": {
    "id": "299173",
@@ -622,9 +597,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299180",
    "soldOut": false,
-   "ratio": 0.3948,
+   "ratio": 0.387,
    "capacity": 385,
-   "free": 152
+   "free": 149
   },
   "299181": {
    "id": "299181",
@@ -697,9 +672,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299183",
    "soldOut": false,
-   "ratio": 0.2208,
+   "ratio": 0.226,
    "capacity": 385,
-   "free": 85
+   "free": 87
   },
   "299184": {
    "id": "299184",
@@ -797,9 +772,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299189",
    "soldOut": false,
-   "ratio": 0.2416,
+   "ratio": 0.2364,
    "capacity": 385,
-   "free": 93
+   "free": 91
   },
   "299192": {
    "id": "299192",
@@ -1122,9 +1097,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299200",
    "soldOut": false,
-   "ratio": 0.3584,
+   "ratio": 0.3532,
    "capacity": 385,
-   "free": 138
+   "free": 136
   },
   "301991": {
    "id": "301991",
@@ -1147,9 +1122,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/301991",
    "soldOut": false,
-   "ratio": 0.6208,
+   "ratio": 0.5922,
    "capacity": 385,
-   "free": 239
+   "free": 228
   },
   "301992": {
    "id": "301992",
@@ -1172,9 +1147,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/301992",
    "soldOut": false,
-   "ratio": 0.5273,
+   "ratio": 0.5221,
    "capacity": 385,
-   "free": 203
+   "free": 201
   },
   "301993": {
    "id": "301993",
@@ -1197,9 +1172,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/301993",
    "soldOut": false,
-   "ratio": 0.5662,
+   "ratio": 0.5558,
    "capacity": 385,
-   "free": 218
+   "free": 214
   }
  }
 }
