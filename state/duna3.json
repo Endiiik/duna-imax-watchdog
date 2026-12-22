@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-22T22:18:14",
+ "updated": "2026-12-22T22:49:07",
  "events": {
-  "291593": {
-   "id": "291593",
-   "film": "Duna: část třetí",
-   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
-   "cinema": "Praha Flora, OC FLORA",
-   "cinemaId": "1052",
-   "datetime": "2026-12-22T22:20:00",
-   "auditorium": "IMAX VOLVO",
-   "attrs": [
-    "12-plus",
-    "2d",
-    "70-mm",
-    "action",
-    "adventure",
-    "drama",
-    "first-subbed-lang-cs",
-    "sci-fi",
-    "subbed"
-   ],
-   "booking": "https://tickets.cinemacity.cz/order/291593",
-   "soldOut": false,
-   "ratio": 0.1506,
-   "capacity": 385,
-   "free": 58
-  },
   "291594": {
    "id": "291594",
    "film": "Duna: část třetí",
@@ -272,9 +247,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299175",
    "soldOut": false,
-   "ratio": 0.2649,
+   "ratio": 0.2597,
    "capacity": 385,
-   "free": 102
+   "free": 100
   },
   "299176": {
    "id": "299176",
@@ -322,9 +297,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299177",
    "soldOut": false,
-   "ratio": 0.2831,
+   "ratio": 0.2779,
    "capacity": 385,
-   "free": 109
+   "free": 107
   },
   "299178": {
    "id": "299178",
@@ -397,9 +372,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299180",
    "soldOut": false,
-   "ratio": 0.3532,
+   "ratio": 0.3506,
    "capacity": 385,
-   "free": 136
+   "free": 135
   },
   "299181": {
    "id": "299181",
@@ -622,9 +597,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299195",
    "soldOut": false,
-   "ratio": 0.1844,
+   "ratio": 0.174,
    "capacity": 385,
-   "free": 71
+   "free": 67
   },
   "299198": {
    "id": "299198",
@@ -672,9 +647,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299187",
    "soldOut": false,
-   "ratio": 0.3143,
+   "ratio": 0.3013,
    "capacity": 385,
-   "free": 121
+   "free": 116
   },
   "299190": {
    "id": "299190",
@@ -947,9 +922,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/301992",
    "soldOut": false,
-   "ratio": 0.3818,
+   "ratio": 0.374,
    "capacity": 385,
-   "free": 147
+   "free": 144
   },
   "301993": {
    "id": "301993",
@@ -997,9 +972,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307395",
    "soldOut": false,
-   "ratio": 0.7714,
+   "ratio": 0.761,
    "capacity": 385,
-   "free": 297
+   "free": 293
   },
   "307398": {
    "id": "307398",
@@ -1022,9 +997,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307398",
    "soldOut": false,
-   "ratio": 0.7091,
+   "ratio": 0.6987,
    "capacity": 385,
-   "free": 273
+   "free": 269
   },
   "307399": {
    "id": "307399",
@@ -1047,9 +1022,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307399",
    "soldOut": false,
-   "ratio": 0.787,
+   "ratio": 0.7818,
    "capacity": 385,
-   "free": 303
+   "free": 301
   },
   "307401": {
    "id": "307401",
@@ -1072,9 +1047,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307401",
    "soldOut": false,
-   "ratio": 0.8208,
+   "ratio": 0.8286,
    "capacity": 385,
-   "free": 316
+   "free": 319
   },
   "307402": {
    "id": "307402",
@@ -1097,9 +1072,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307402",
    "soldOut": false,
-   "ratio": 0.6234,
+   "ratio": 0.6156,
    "capacity": 385,
-   "free": 240
+   "free": 237
   },
   "307403": {
    "id": "307403",
@@ -1147,9 +1122,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307404",
    "soldOut": false,
-   "ratio": 0.6,
+   "ratio": 0.5896,
    "capacity": 385,
-   "free": 231
+   "free": 227
   },
   "307405": {
    "id": "307405",
@@ -1172,9 +1147,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307405",
    "soldOut": false,
-   "ratio": 0.8182,
+   "ratio": 0.8104,
    "capacity": 385,
-   "free": 315
+   "free": 312
   },
   "307406": {
    "id": "307406",
@@ -1222,9 +1197,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307407",
    "soldOut": false,
-   "ratio": 0.6883,
+   "ratio": 0.6675,
    "capacity": 385,
-   "free": 265
+   "free": 257
   },
   "307408": {
    "id": "307408",
@@ -1247,9 +1222,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307408",
    "soldOut": false,
-   "ratio": 0.6545,
+   "ratio": 0.6494,
    "capacity": 385,
-   "free": 252
+   "free": 250
   },
   "307409": {
    "id": "307409",
@@ -1272,9 +1247,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307409",
    "soldOut": false,
-   "ratio": 0.6987,
+   "ratio": 0.6753,
    "capacity": 385,
-   "free": 269
+   "free": 260
   },
   "307410": {
    "id": "307410",
@@ -1347,9 +1322,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307413",
    "soldOut": false,
-   "ratio": 0.9039,
+   "ratio": 0.8805,
    "capacity": 385,
-   "free": 348
+   "free": 339
   },
   "307414": {
    "id": "307414",
@@ -1397,9 +1372,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307415",
    "soldOut": false,
-   "ratio": 0.8727,
+   "ratio": 0.8649,
    "capacity": 385,
-   "free": 336
+   "free": 333
   },
   "307418": {
    "id": "307418",
@@ -1422,9 +1397,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307418",
    "soldOut": false,
-   "ratio": 0.9558,
+   "ratio": 0.9506,
    "capacity": 385,
-   "free": 368
+   "free": 366
   },
   "307419": {
    "id": "307419",
@@ -1522,9 +1497,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307425",
    "soldOut": false,
-   "ratio": 0.9377,
+   "ratio": 0.9325,
    "capacity": 385,
-   "free": 361
+   "free": 359
   },
   "307426": {
    "id": "307426",
@@ -1547,9 +1522,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307426",
    "soldOut": false,
-   "ratio": 0.9195,
+   "ratio": 0.9013,
    "capacity": 385,
-   "free": 354
+   "free": 347
   },
   "307427": {
    "id": "307427",
@@ -1597,9 +1572,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307428",
    "soldOut": false,
-   "ratio": 0.8468,
+   "ratio": 0.8364,
    "capacity": 385,
-   "free": 326
+   "free": 322
   }
  }
 }
