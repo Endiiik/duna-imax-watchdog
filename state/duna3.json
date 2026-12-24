@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:14:49",
+ "updated": "2026-12-25T00:45:32",
  "events": {
   "299173": {
    "id": "299173",
@@ -122,9 +122,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299178",
    "soldOut": false,
-   "ratio": 0.2494,
+   "ratio": 0.2468,
    "capacity": 385,
-   "free": 96
+   "free": 95
   },
   "299179": {
    "id": "299179",
@@ -747,9 +747,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/301993",
    "soldOut": false,
-   "ratio": 0.3429,
+   "ratio": 0.3377,
    "capacity": 385,
-   "free": 132
+   "free": 130
   },
   "307395": {
    "id": "307395",
@@ -772,9 +772,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307395",
    "soldOut": false,
-   "ratio": 0.5247,
+   "ratio": 0.5195,
    "capacity": 385,
-   "free": 202
+   "free": 200
   },
   "307398": {
    "id": "307398",
@@ -872,9 +872,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307402",
    "soldOut": false,
-   "ratio": 0.4649,
+   "ratio": 0.4597,
    "capacity": 385,
-   "free": 179
+   "free": 177
   },
   "307403": {
    "id": "307403",
@@ -1047,9 +1047,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307409",
    "soldOut": false,
-   "ratio": 0.5195,
+   "ratio": 0.5143,
    "capacity": 385,
-   "free": 200
+   "free": 198
   },
   "307410": {
    "id": "307410",
@@ -1197,9 +1197,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307418",
    "soldOut": false,
-   "ratio": 0.8468,
+   "ratio": 0.8416,
    "capacity": 385,
-   "free": 326
+   "free": 324
   },
   "307419": {
    "id": "307419",
@@ -1222,9 +1222,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307419",
    "soldOut": false,
-   "ratio": 0.7455,
+   "ratio": 0.7403,
    "capacity": 385,
-   "free": 287
+   "free": 285
   },
   "307420": {
    "id": "307420",
@@ -1372,9 +1372,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307428",
    "soldOut": false,
-   "ratio": 0.6545,
+   "ratio": 0.6468,
    "capacity": 385,
-   "free": 252
+   "free": 249
   }
  }
 }
