@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:10:13",
+ "updated": "2026-12-24T21:40:52",
  "events": {
   "299173": {
    "id": "299173",
@@ -72,9 +72,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299176",
    "soldOut": false,
-   "ratio": 0.3247,
+   "ratio": 0.3221,
    "capacity": 385,
-   "free": 125
+   "free": 124
   },
   "299177": {
    "id": "299177",
@@ -197,9 +197,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299181",
    "soldOut": false,
-   "ratio": 0.2961,
+   "ratio": 0.2909,
    "capacity": 385,
-   "free": 114
+   "free": 112
   },
   "299182": {
    "id": "299182",
@@ -672,9 +672,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299200",
    "soldOut": false,
-   "ratio": 0.3169,
+   "ratio": 0.3117,
    "capacity": 385,
-   "free": 122
+   "free": 120
   },
   "301991": {
    "id": "301991",
@@ -772,9 +772,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307395",
    "soldOut": false,
-   "ratio": 0.5403,
+   "ratio": 0.5299,
    "capacity": 385,
-   "free": 208
+   "free": 204
   },
   "307398": {
    "id": "307398",
@@ -822,9 +822,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307399",
    "soldOut": false,
-   "ratio": 0.561,
+   "ratio": 0.5481,
    "capacity": 385,
-   "free": 216
+   "free": 211
   },
   "307401": {
    "id": "307401",
@@ -1222,9 +1222,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307419",
    "soldOut": false,
-   "ratio": 0.7558,
+   "ratio": 0.7506,
    "capacity": 385,
-   "free": 291
+   "free": 289
   },
   "307420": {
    "id": "307420",
@@ -1272,9 +1272,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307424",
    "soldOut": false,
-   "ratio": 0.6961,
+   "ratio": 0.6909,
    "capacity": 385,
-   "free": 268
+   "free": 266
   },
   "307425": {
    "id": "307425",
@@ -1372,9 +1372,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307428",
    "soldOut": false,
-   "ratio": 0.6779,
+   "ratio": 0.6753,
    "capacity": 385,
-   "free": 261
+   "free": 260
   }
  }
 }
