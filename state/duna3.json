@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:36:55",
+ "updated": "2026-12-27T21:07:49",
  "events": {
   "299185": {
    "id": "299185",
@@ -147,9 +147,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299198",
    "soldOut": false,
-   "ratio": 0.2701,
+   "ratio": 0.2649,
    "capacity": 385,
-   "free": 104
+   "free": 102
   },
   "299187": {
    "id": "299187",
@@ -297,9 +297,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299188",
    "soldOut": false,
-   "ratio": 0.3143,
+   "ratio": 0.3117,
    "capacity": 385,
-   "free": 121
+   "free": 120
   },
   "299191": {
    "id": "299191",
@@ -497,9 +497,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307395",
    "soldOut": false,
-   "ratio": 0.4026,
+   "ratio": 0.3974,
    "capacity": 385,
-   "free": 155
+   "free": 153
   },
   "307398": {
    "id": "307398",
@@ -522,9 +522,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307398",
    "soldOut": false,
-   "ratio": 0.3558,
+   "ratio": 0.3506,
    "capacity": 385,
-   "free": 137
+   "free": 135
   },
   "307399": {
    "id": "307399",
@@ -697,9 +697,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307406",
    "soldOut": false,
-   "ratio": 0.4909,
+   "ratio": 0.4857,
    "capacity": 385,
-   "free": 189
+   "free": 187
   },
   "307407": {
    "id": "307407",
@@ -722,9 +722,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307407",
    "soldOut": false,
-   "ratio": 0.413,
+   "ratio": 0.4078,
    "capacity": 385,
-   "free": 159
+   "free": 157
   },
   "307408": {
    "id": "307408",
@@ -922,9 +922,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307418",
    "soldOut": false,
-   "ratio": 0.7299,
+   "ratio": 0.7273,
    "capacity": 385,
-   "free": 281
+   "free": 280
   },
   "307419": {
    "id": "307419",
@@ -972,9 +972,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307420",
    "soldOut": false,
-   "ratio": 0.4649,
+   "ratio": 0.4597,
    "capacity": 385,
-   "free": 179
+   "free": 177
   },
   "307424": {
    "id": "307424",
