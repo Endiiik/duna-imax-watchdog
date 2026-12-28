@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:31:10",
+ "updated": "2026-12-28T12:02:10",
  "events": {
   "299189": {
    "id": "299189",
@@ -97,9 +97,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299198",
    "soldOut": false,
-   "ratio": 0.2649,
+   "ratio": 0.2494,
    "capacity": 385,
-   "free": 102
+   "free": 96
   },
   "299187": {
    "id": "299187",
@@ -147,9 +147,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299190",
    "soldOut": false,
-   "ratio": 0.187,
+   "ratio": 0.1844,
    "capacity": 385,
-   "free": 72
+   "free": 71
   },
   "299193": {
    "id": "299193",
@@ -197,9 +197,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299196",
    "soldOut": false,
-   "ratio": 0.161,
+   "ratio": 0.1558,
    "capacity": 385,
-   "free": 62
+   "free": 60
   },
   "299199": {
    "id": "299199",
@@ -247,9 +247,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/299188",
    "soldOut": false,
-   "ratio": 0.3091,
+   "ratio": 0.3039,
    "capacity": 385,
-   "free": 119
+   "free": 117
   },
   "299191": {
    "id": "299191",
@@ -447,9 +447,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307395",
    "soldOut": false,
-   "ratio": 0.3844,
+   "ratio": 0.3792,
    "capacity": 385,
-   "free": 148
+   "free": 146
   },
   "307398": {
    "id": "307398",
@@ -522,9 +522,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307401",
    "soldOut": false,
-   "ratio": 0.4623,
+   "ratio": 0.4571,
    "capacity": 385,
-   "free": 178
+   "free": 176
   },
   "307402": {
    "id": "307402",
@@ -747,9 +747,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307410",
    "soldOut": false,
-   "ratio": 0.6156,
+   "ratio": 0.6104,
    "capacity": 385,
-   "free": 237
+   "free": 235
   },
   "307411": {
    "id": "307411",
@@ -772,9 +772,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307411",
    "soldOut": false,
-   "ratio": 0.6701,
+   "ratio": 0.6675,
    "capacity": 385,
-   "free": 258
+   "free": 257
   },
   "307413": {
    "id": "307413",
