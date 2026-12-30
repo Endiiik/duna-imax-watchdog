@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-30T08:52:55",
+ "updated": "2026-12-30T09:24:10",
  "events": {
-  "299188": {
-   "id": "299188",
-   "film": "Duna: část třetí",
-   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
-   "cinema": "Praha Flora, OC FLORA",
-   "cinemaId": "1052",
-   "datetime": "2026-12-30T09:00:00",
-   "auditorium": "IMAX VOLVO",
-   "attrs": [
-    "12-plus",
-    "2d",
-    "70-mm",
-    "action",
-    "adventure",
-    "drama",
-    "first-subbed-lang-cs",
-    "sci-fi",
-    "subbed"
-   ],
-   "booking": "https://tickets.cinemacity.cz/order/299188",
-   "soldOut": false,
-   "ratio": 0.2675,
-   "capacity": 385,
-   "free": 103
-  },
   "299191": {
    "id": "299191",
    "film": "Duna: část třetí",
@@ -197,9 +172,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/301993",
    "soldOut": false,
-   "ratio": 0.2338,
+   "ratio": 0.2286,
    "capacity": 385,
-   "free": 90
+   "free": 88
   },
   "307395": {
    "id": "307395",
@@ -1047,9 +1022,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309187",
    "soldOut": false,
-   "ratio": 0.8545,
+   "ratio": 0.8468,
    "capacity": 385,
-   "free": 329
+   "free": 326
   },
   "309188": {
    "id": "309188",
@@ -1072,9 +1047,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309188",
    "soldOut": false,
-   "ratio": 0.6442,
+   "ratio": 0.6338,
    "capacity": 385,
-   "free": 248
+   "free": 244
   },
   "309189": {
    "id": "309189",
@@ -1122,9 +1097,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309190",
    "soldOut": false,
-   "ratio": 0.6286,
+   "ratio": 0.6234,
    "capacity": 385,
-   "free": 242
+   "free": 240
   },
   "309191": {
    "id": "309191",
@@ -1247,9 +1222,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309195",
    "soldOut": false,
-   "ratio": 0.7013,
+   "ratio": 0.6961,
    "capacity": 385,
-   "free": 270
+   "free": 268
   },
   "309196": {
    "id": "309196",
