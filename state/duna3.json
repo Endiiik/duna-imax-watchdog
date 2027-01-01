@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:50:02",
+ "updated": "2027-01-01T13:20:41",
  "events": {
   "307395": {
    "id": "307395",
@@ -47,9 +47,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307398",
    "soldOut": false,
-   "ratio": 0.2208,
+   "ratio": 0.2156,
    "capacity": 385,
-   "free": 85
+   "free": 83
   },
   "307399": {
    "id": "307399",
@@ -522,9 +522,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/307424",
    "soldOut": false,
-   "ratio": 0.5117,
+   "ratio": 0.5091,
    "capacity": 385,
-   "free": 197
+   "free": 196
   },
   "307425": {
    "id": "307425",
@@ -672,9 +672,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309180",
    "soldOut": false,
-   "ratio": 0.8104,
+   "ratio": 0.8052,
    "capacity": 385,
-   "free": 312
+   "free": 310
   },
   "309181": {
    "id": "309181",
@@ -972,9 +972,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309192",
    "soldOut": false,
-   "ratio": 0.7143,
+   "ratio": 0.7117,
    "capacity": 385,
-   "free": 275
+   "free": 274
   },
   "309193": {
    "id": "309193",
@@ -1022,9 +1022,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309194",
    "soldOut": false,
-   "ratio": 0.5922,
+   "ratio": 0.587,
    "capacity": 385,
-   "free": 228
+   "free": 226
   },
   "309195": {
    "id": "309195",
@@ -1197,9 +1197,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309201",
    "soldOut": false,
-   "ratio": 0.9221,
+   "ratio": 0.9247,
    "capacity": 385,
-   "free": 355
+   "free": 356
   },
   "309202": {
    "id": "309202",
@@ -1222,9 +1222,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309202",
    "soldOut": false,
-   "ratio": 0.8675,
+   "ratio": 0.8649,
    "capacity": 385,
-   "free": 334
+   "free": 333
   },
   "309203": {
    "id": "309203",
@@ -1372,9 +1372,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309208",
    "soldOut": false,
-   "ratio": 0.8,
+   "ratio": 0.7948,
    "capacity": 385,
-   "free": 308
+   "free": 306
   }
  }
 }
