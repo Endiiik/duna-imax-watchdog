@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:49:58",
+ "updated": "2027-01-02T08:20:47",
  "events": {
   "307401": {
    "id": "307401",
@@ -672,9 +672,9 @@
    ],
    "booking": "https://tickets.cinemacity.cz/order/309183",
    "soldOut": false,
-   "ratio": 0.8468,
+   "ratio": 0.8442,
    "capacity": 385,
-   "free": 326
+   "free": 325
   },
   "309184": {
    "id": "309184",
